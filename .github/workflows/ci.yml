@@ -7,5 +7,5 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Print message
+      - name: 23f3002451@ds.study.iitm.ac.in
         run: echo "Hello from GitHub Actions"
